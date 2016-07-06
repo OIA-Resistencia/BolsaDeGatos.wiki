@@ -1,1 +1,0 @@
-La resolución de este problema se desarrollara en la carpeta [/luna](https://github.com/OIA-Resistencia/BolsaDeGatos/tree/master/luna)

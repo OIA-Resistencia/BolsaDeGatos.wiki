@@ -4,7 +4,7 @@ Atención: no olvide leer todos los puntos requeridos antes de comenzar a trabaj
 
 Hacer lo siguiente: 
 
-1) Abrir el archivo luna.txt y hacer una copia de los tres párrafos unos renglones debajo del texto dado (¡no borrar el original!). Las modificaciones deberán ser realizadas en esta copia, dejando los tres párrafos originales intactos.
+1) Abrir el archivo [luna.txt](https://github.com/OIA-Resistencia/BolsaDeGatos/blob/master/luna/luna.txt) y hacer una copia de los tres párrafos unos renglones debajo del texto dado (¡no borrar el original!). Las modificaciones deberán ser realizadas en esta copia, dejando los tres párrafos originales intactos.
 
 2) Para poder distinguir con claridad el texto original de la copia, cambiar el Tipo de letra. Elegir cualquiera que no sea ni Arial ni Times New Roman.
 

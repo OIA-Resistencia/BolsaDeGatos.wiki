@@ -1,3 +1,5 @@
+La resolución de este problema se desarrollara en la carpeta [/luna](https://github.com/OIA-Resistencia/BolsaDeGatos/tree/master/luna)
+
 Los 3 párrafos del archivo luna.txt fueron extractados del cuento "La luna roja" de Roberto Arlt
 
 Atención: no olvide leer todos los puntos requeridos antes de comenzar a trabajar. 

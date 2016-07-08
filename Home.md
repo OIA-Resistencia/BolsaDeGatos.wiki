@@ -2,4 +2,4 @@
 La documentación necesaria para resolver los respectivos proyectos de este repo la vas a poder encontrar aquí.
 
 ## Enunciados
-[Luna](https://github.com/OIA-Resistencia/BolsaDeGatos/wiki/Luna) 
+[Compresión](https://github.com/OIA-Resistencia/BolsaDeGatos/wiki/Compresión) 

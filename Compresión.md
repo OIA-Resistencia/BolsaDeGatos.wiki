@@ -5,4 +5,5 @@ Se pide escribir dos programas, **CODIFICA.EXE** y **DECODIF.EXE**, tales que:
 2. Decodif.exe debe leer un archivo MENSAJE.COD (generado por codifica.exe) y escribir en el archivo de texto MENSAJE.RES una reconstrucción del mensaje original.
 
 _Notas: Para su labor, debe suponer que el contenido del archivo MENSAJE.DAT original se compone de líneas con solo letras mayúsculas (A..Z, sin Ñ), blancos, y los símbolos de punto (.) y coma (,); y es un texto legible._
+
 El tamaño máximo del archivo MENSAJE.DAT es de 2000 caracteres.
